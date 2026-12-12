@@ -125,6 +125,7 @@ Cloudflare 的基础设施建立在庞大的全球网络之上，利用 **Anycas
 | [NetBird](https://github.com/reclaimid/netbird) | **Zero Trust**。基于 WireGuard 的开源零信任网络平台，可作为 Cloudflare Tunnel 的自托管替代方案。 |  | 热门 |
 | [Octelium](https://github.com/octelium/octelium) | 统一的零信任安全访问平台，简化内部服务的安全暴露。 |  | 维护中 |
 | [Moltworker](https://github.com/molt/moltworker) | 用于 Cloudflare Zero Trust 的中间件，处理复杂的认证逻辑。 |  | 维护中 |
+| [money-agent-guard-api](https://github.com/mheci/money-agent-guard-mcp) | **AI 安全网关**。零依赖 Cloudflare Workers AI Agent 安全防火墙：Prompt 注入/越狱检测、SSRF 防护与 13 类密钥/助记词脱敏。 | https://money-agent-guard-api.cf-fc2.workers.dev | 维护中 |
 
 ## 🚀 隧道、代理与加速
 
