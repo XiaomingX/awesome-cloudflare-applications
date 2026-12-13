@@ -66,6 +66,7 @@ Cloudflare 的基础设施建立在庞大的全球网络之上，利用 **Anycas
 | [AI-Agent-Scaffold](https://github.com/cloudflare/agents-sdk) | **新热门**。用于构建在边缘运行的自主 AI 代理的框架。 |  | 官方 |
 | [grammY](https://github.com/grammyjs/grammY) | **推荐**。现代、类型安全的 Telegram 机器人框架，原生支持 Workers。 |  | 热门 |
 | [Firewall for AI](https://blog.cloudflare.com/firewall-for-ai/) | 专为 LLM 设计的安全层，防止模型被攻击或滥用。 |  | 官方 |
+| [Holosol](https://github.com/staccDOTsol/holosol-iaas) | **开源**。基于 Cloudflare Workers + KV + Durable Objects 的多链 HTTP 402 (x402 v2) SuperRPC、Streamable HTTP MCP 与实时 SSE Pulse 流网关（Solana + 13 EVM 链，11 个可验证策略源）。 | <https://holosol.xyz/pulse> | 维护中 |
 
 ## 📊 网站分析
 
